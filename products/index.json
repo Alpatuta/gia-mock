@@ -1,0 +1,7 @@
+{
+  "meta": { "source": "GIA-MOCK", "notes": "Listado de productos con spec disponible en el mock. GIA real puede exponer un endpoint equivalente o no; si no existe, este archivo solo se usa en la POC para poblar el buscador de códigos." },
+  "items": [
+    { "product_code": "300110-10", "product_name": "Queso en Polvo Tipo Andino", "spec_url": "products/300110-10/spec.json" },
+    { "product_code": "300220-10", "product_name": "Mezcla 4 Quesos Export Ficticia", "spec_url": "products/300220-10/spec.json" }
+  ]
+}

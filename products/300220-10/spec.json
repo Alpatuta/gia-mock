@@ -1,0 +1,19 @@
+{
+  "product_code": "300220-10",
+  "product_name": "Mezcla 4 Quesos Export Ficticia",
+  "mg_min": 0.28,
+  "mg_max": 0.33,
+  "ms_min": 0.95,
+  "ms_max": 0.97,
+  "salt_min": 0.05,
+  "salt_max": 0.08,
+  "lactose_max": 0.06,
+  "protein_min": 0.10,
+  "protein_max": 0.20,
+  "phosphate_max": null,
+  "ph_min": 5.5,
+  "ph_max": 6.0,
+  "required_flavor_cheeses": ["MPX00130", "MPX00120"],
+  "yield_std_pct": 0.97,
+  "notes": "Debe declarar queso azul y cheddar (códigos exactos MPX00130 y MPX00120). Estructura inspirada en el ejercicio 309005 (declaración de quesos a cliente)."
+}

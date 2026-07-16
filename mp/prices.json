@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "source": "GIA-MOCK",
+    "version": "1.0",
+    "generated_at": "2026-07-16T09:00:00Z",
+    "notes": "Precios de compra por MP y lote (stock costeado). price_usd_kg_ms = price_usd_kg / ms_pct, calculado por conveniencia; GIA real podría no exponerlo y en ese caso lo calcula el flow."
+  },
+  "items": [
+    { "gia_code": "MPX00101", "lote": "QF001-26", "price_usd_kg": 3.65, "ms_pct": 0.6095, "price_usd_kg_ms": 5.9885 },
+    { "gia_code": "MPX00102", "lote": "QF014-25", "price_usd_kg": 3.40, "ms_pct": 0.5880, "price_usd_kg_ms": 5.7823 },
+    { "gia_code": "MPX00110", "lote": "QI003-26", "price_usd_kg": 3.06, "ms_pct": 0.5458, "price_usd_kg_ms": 5.6064 },
+    { "gia_code": "MPX00120", "lote": "QI002-26", "price_usd_kg": 4.70, "ms_pct": 0.6499, "price_usd_kg_ms": 7.2319 },
+    { "gia_code": "MPX00130", "lote": "QI003-26", "price_usd_kg": 2.62, "ms_pct": 0.5849, "price_usd_kg_ms": 4.4794 },
+    { "gia_code": "MPX00140", "lote": "QP002-26", "price_usd_kg": 4.20, "ms_pct": 0.6800, "price_usd_kg_ms": 6.1765 },
+    { "gia_code": "MPX00201", "lote": "QN015-26", "price_usd_kg": 3.84, "ms_pct": 0.5535, "price_usd_kg_ms": 6.9377 },
+    { "gia_code": "MPX00202", "lote": "QN018-26", "price_usd_kg": 3.72, "ms_pct": 0.5410, "price_usd_kg_ms": 6.8762 },
+    { "gia_code": "MPX00210", "lote": "QI006-26", "price_usd_kg": 2.41, "ms_pct": 0.4562, "price_usd_kg_ms": 5.2828 },
+    { "gia_code": "MPX00211", "lote": "QI009-26", "price_usd_kg": 2.34, "ms_pct": 0.4130, "price_usd_kg_ms": 5.6659 },
+    { "gia_code": "MPX00220", "lote": "QR004-26", "price_usd_kg": 1.20, "ms_pct": 0.3820, "price_usd_kg_ms": 3.1414 },
+    { "gia_code": "MPX00230", "lote": "QN002-25", "price_usd_kg": 6.73, "ms_pct": 0.6657, "price_usd_kg_ms": 10.1097 },
+    { "gia_code": "MPX00330", "lote": "M001-26",  "price_usd_kg": 4.71, "ms_pct": 0.8500, "price_usd_kg_ms": 5.5412 },
+    { "gia_code": "MPX00331", "lote": "CR002-26", "price_usd_kg": 3.10, "ms_pct": 0.4100, "price_usd_kg_ms": 7.5610 },
+    { "gia_code": "ADX00001", "lote": "AD-SAL-26", "price_usd_kg": 0.44, "ms_pct": 1.00, "price_usd_kg_ms": 0.44 },
+    { "gia_code": "ADX00002", "lote": "AD-FOS-26", "price_usd_kg": 2.73, "ms_pct": 0.95, "price_usd_kg_ms": 2.8737 },
+    { "gia_code": "ADX00003", "lote": "AD-SUE-26", "price_usd_kg": 1.40, "ms_pct": 0.95, "price_usd_kg_ms": 1.4737 },
+    { "gia_code": "ADX00004", "lote": "AD-CUA-26", "price_usd_kg": 6.40, "ms_pct": 0.95, "price_usd_kg_ms": 6.7368 },
+    { "gia_code": "ADX00005", "lote": "AGUA",      "price_usd_kg": 0.00, "ms_pct": 0.00, "price_usd_kg_ms": null }
+  ]
+}
