@@ -1,19 +1,19 @@
 {
   "product_code": "300110-10",
   "product_name": "Queso en Polvo Tipo Andino",
-  "mg_min": 0.40,
-  "mg_max": 0.44,
+  "mg_min": 0.44,
+  "mg_max": 0.50,
   "ms_min": 0.95,
   "ms_max": 0.97,
   "salt_min": 0.05,
   "salt_max": 0.08,
   "lactose_max": 0.06,
-  "protein_min": 0.30,
-  "protein_max": 0.40,
+  "protein_min": 0.20,
+  "protein_max": 0.28,
   "phosphate_max": 0.02,
   "ph_min": 5.6,
   "ph_max": 6.2,
   "required_flavor_cheeses": ["MPX001"],
   "yield_std_pct": 0.97,
-  "notes": "Perfil semiduro suave. Base ficticia inspirada en la estructura del ejercicio PRENV 010294-10. Requiere al menos un lote de la familia Cerro Alto (códigos MPX001xx)."
+  "notes": "Perfil semiduro suave. Rangos MG/proteina sobre materia seca, ajustados para coherencia con el stock ficticio de la POC. Requiere al menos un lote de la familia Cerro Alto (codigos MPX001xx)."
 }

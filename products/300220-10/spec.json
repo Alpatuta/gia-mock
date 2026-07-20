@@ -15,5 +15,5 @@
   "ph_max": 6.0,
   "required_flavor_cheeses": ["MPX00130", "MPX00120"],
   "yield_std_pct": 0.97,
-  "notes": "Debe declarar queso azul y cheddar (códigos exactos MPX00130 y MPX00120). Estructura inspirada en el ejercicio 309005 (declaración de quesos a cliente)."
+  "notes": "Debe declarar queso azul y cheddar (codigos exactos MPX00130 y MPX00120). Estructura inspirada en el ejercicio 309005."
 }
