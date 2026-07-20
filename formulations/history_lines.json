@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "source": "GIA-MOCK",
+    "version": "2.0",
+    "notes": "Lineas historicas. Join por formulation_id."
+  },
+  "items": [
+    {
+      "formulation_id": "FORM-SEED-0001",
+      "mp_gia_code": "MPX00101",
+      "mp_lote": "QF001-26",
+      "mp_name": "Queso Cerro Alto Semiduro",
+      "kg_used": 50,
+      "ms_pct_applied": 0.6095,
+      "mg_pct_applied": 0.4922,
+      "prot_pct_applied": 0.24,
+      "price_usd_kg_applied": 3.65,
+      "line_order": 1
+    },
+    {
+      "formulation_id": "FORM-SEED-0001",
+      "mp_gia_code": "MPX00110",
+      "mp_lote": "QI003-26",
+      "mp_name": "Danes Nordico 45+ Ficticio",
+      "kg_used": 220,
+      "ms_pct_applied": 0.5458,
+      "mg_pct_applied": 0.4855,
+      "prot_pct_applied": 0.2,
+      "price_usd_kg_applied": 3.06,
+      "line_order": 2
+    },
+    {
+      "formulation_id": "FORM-SEED-0001",
+      "mp_gia_code": "MPX00201",
+      "mp_lote": "QN015-26",
+      "mp_name": "Mozzarella La Pradera",
+      "kg_used": 20,
+      "ms_pct_applied": 0.5535,
+      "mg_pct_applied": 0.3794,
+      "prot_pct_applied": 0.24,
+      "price_usd_kg_applied": 3.84,
+      "line_order": 3
+    },
+    {
+      "formulation_id": "FORM-SEED-0001",
+      "mp_gia_code": "MPX00220",
+      "mp_lote": "QR004-26",
+      "mp_name": "Requeson Granel Ficticio",
+      "kg_used": 50,
+      "ms_pct_applied": 0.382,
+      "mg_pct_applied": 0.141,
+      "prot_pct_applied": 0.12,
+      "price_usd_kg_applied": 1.2,
+      "line_order": 4
+    },
+    {
+      "formulation_id": "FORM-SEED-0002",
+      "mp_gia_code": "MPX00101",
+      "mp_lote": "QF014-25",
+      "mp_name": "Queso Cerro Alto Semiduro",
+      "kg_used": 120,
+      "ms_pct_applied": 0.588,
+      "mg_pct_applied": 0.475,
+      "prot_pct_applied": 0.235,
+      "price_usd_kg_applied": 3.4,
+      "line_order": 1
+    },
+    {
+      "formulation_id": "FORM-SEED-0002",
+      "mp_gia_code": "MPX00110",
+      "mp_lote": "QI014-25",
+      "mp_name": "Danes Nordico 45+ Ficticio",
+      "kg_used": 220,
+      "ms_pct_applied": 0.539,
+      "mg_pct_applied": 0.479,
+      "prot_pct_applied": 0.195,
+      "price_usd_kg_applied": 2.95,
+      "line_order": 2
+    },
+    {
+      "formulation_id": "FORM-SEED-0002",
+      "mp_gia_code": "MPX00201",
+      "mp_lote": "QN018-26",
+      "mp_name": "Mozzarella La Pradera",
+      "kg_used": 20,
+      "ms_pct_applied": 0.541,
+      "mg_pct_applied": 0.365,
+      "prot_pct_applied": 0.235,
+      "price_usd_kg_applied": 3.72,
+      "line_order": 3
+    },
+    {
+      "formulation_id": "FORM-SEED-0002",
+      "mp_gia_code": "MPX00220",
+      "mp_lote": "QR007-26",
+      "mp_name": "Requeson Granel Ficticio",
+      "kg_used": 50,
+      "ms_pct_applied": 0.415,
+      "mg_pct_applied": 0.152,
+      "prot_pct_applied": 0.125,
+      "price_usd_kg_applied": 1.28,
+      "line_order": 4
+    },
+    {
+      "formulation_id": "FORM-SEED-0003",
+      "mp_gia_code": "MPX00130",
+      "mp_lote": "QI003-26",
+      "mp_name": "Azul Valle Escondido 60+",
+      "kg_used": 35,
+      "ms_pct_applied": 0.5849,
+      "mg_pct_applied": 0.624,
+      "prot_pct_applied": 0.16,
+      "price_usd_kg_applied": 2.62,
+      "line_order": 1
+    },
+    {
+      "formulation_id": "FORM-SEED-0003",
+      "mp_gia_code": "MPX00120",
+      "mp_lote": "QI002-26",
+      "mp_name": "Cheddar Aurora Import",
+      "kg_used": 45,
+      "ms_pct_applied": 0.6499,
+      "mg_pct_applied": 0.4616,
+      "prot_pct_applied": 0.24,
+      "price_usd_kg_applied": 4.7,
+      "line_order": 2
+    },
+    {
+      "formulation_id": "FORM-SEED-0003",
+      "mp_gia_code": "MPX00210",
+      "mp_lote": "QI006-26",
+      "mp_name": "Blanco Salmuera 40+ (Pelado)",
+      "kg_used": 20,
+      "ms_pct_applied": 0.4562,
+      "mg_pct_applied": 0.3726,
+      "prot_pct_applied": 0.14,
+      "price_usd_kg_applied": 2.41,
+      "line_order": 3
+    },
+    {
+      "formulation_id": "FORM-SEED-0003",
+      "mp_gia_code": "MPX00220",
+      "mp_lote": "QR004-26",
+      "mp_name": "Requeson Granel Ficticio",
+      "kg_used": 220,
+      "ms_pct_applied": 0.382,
+      "mg_pct_applied": 0.141,
+      "prot_pct_applied": 0.12,
+      "price_usd_kg_applied": 1.2,
+      "line_order": 4
+    },
+    {
+      "formulation_id": "FORM-SEED-0004",
+      "mp_gia_code": "MPX00130",
+      "mp_lote": "QI012-25",
+      "mp_name": "Azul Valle Escondido 60+",
+      "kg_used": 30,
+      "ms_pct_applied": 0.6171,
+      "mg_pct_applied": 0.632,
+      "prot_pct_applied": 0.2,
+      "price_usd_kg_applied": 2.47,
+      "line_order": 1
+    },
+    {
+      "formulation_id": "FORM-SEED-0004",
+      "mp_gia_code": "MPX00120",
+      "mp_lote": "QI011-26",
+      "mp_name": "Cheddar Aurora Import",
+      "kg_used": 42,
+      "ms_pct_applied": 0.638,
+      "mg_pct_applied": 0.455,
+      "prot_pct_applied": 0.235,
+      "price_usd_kg_applied": 4.55,
+      "line_order": 2
+    },
+    {
+      "formulation_id": "FORM-SEED-0004",
+      "mp_gia_code": "MPX00210",
+      "mp_lote": "QI010-26",
+      "mp_name": "Blanco Salmuera 40+ (Pelado)",
+      "kg_used": 20,
+      "ms_pct_applied": 0.448,
+      "mg_pct_applied": 0.385,
+      "prot_pct_applied": 0.142,
+      "price_usd_kg_applied": 2.38,
+      "line_order": 3
+    },
+    {
+      "formulation_id": "FORM-SEED-0004",
+      "mp_gia_code": "MPX00220",
+      "mp_lote": "QR007-26",
+      "mp_name": "Requeson Granel Ficticio",
+      "kg_used": 220,
+      "ms_pct_applied": 0.415,
+      "mg_pct_applied": 0.152,
+      "prot_pct_applied": 0.125,
+      "price_usd_kg_applied": 1.28,
+      "line_order": 4
+    }
+  ]
+}
